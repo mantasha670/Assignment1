@@ -1,0 +1,1 @@
+IT is a output file that im creating using echo
